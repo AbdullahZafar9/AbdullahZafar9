@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi, I'm Abdullah Zafar 👋
 
-<!--
-**AbdullahZafar9/AbdullahZafar9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
 
-Here are some ideas to get you started:
+- 🎓 BS Computer Science Graduate
+- 💻 Passionate about Flutter, React, and Full Stack Development
+- 🤖 Interested in AI-powered applications
+- 🌍 Preparing for my Master's in Information Systems
+- 📍 Pakistan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tech Stack
+
+### Languages
+
+- C++
+- Java
+- JavaScript
+- Dart
+- Python
+
+### Frameworks
+
+- Flutter
+- React
+- Node.js
+
+### Tools
+
+- Git
+- GitHub
+- VS Code
+- Firebase
+
+---
+
+## 📂 Featured Projects
+
+### 🍽️ Food Show (React)
+
+A responsive React web application that displays restaurant meals by category with a modern user interface.
+
+### 📱 Skin Vision
+
+AI-powered skin disease detection mobile application built with Flutter.
+
+### 🚗 Car Rental
+
+Web application for vehicle booking and management.
+
+---
+
+## 📫 Connect with Me
+
+- GitHub: https://github.com/AbdullahZafar9
+
+---
+
+⭐ Thanks for visiting my profile!

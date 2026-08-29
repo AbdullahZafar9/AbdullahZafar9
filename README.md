@@ -5,7 +5,6 @@
 - 🎓 BS Computer Science Graduate
 - 💻 Passionate about Flutter, React, and Full Stack Development
 - 🤖 Interested in AI-powered applications
-- 🌍 Preparing for my Master's in Information Systems
 - 📍 Pakistan
 
 ---

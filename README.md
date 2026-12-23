@@ -15,7 +15,7 @@
 
 ---
 
-## $ whoami
+## About
 
 I'm **Abdullah Zafar**, a Full-Stack Developer and Computer Science graduate based in Islamabad, Pakistan. I build production web products end to end — from relational schemas and role-based APIs to motion-rich, accessible interfaces that stay fast on a phone and a desktop.
 
@@ -23,7 +23,7 @@ My work spans multi-tenant commerce platforms, logistics and project-management 
 
 ---
 
-## $ stack --current
+## Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 16" />
@@ -51,7 +51,7 @@ My work spans multi-tenant commerce platforms, logistics and project-management 
 
 ---
 
-## $ cat principles.md
+## Engineering Approach
 
 - **Type-safe from edge to database** — TypeScript across app and data layers, with Zod validating API boundaries.
 - **Constraints live in the database** — PostgreSQL Row-Level Security, unique indexes, conditional stock updates and Prisma transactions back up the application layer.
@@ -61,7 +61,7 @@ My work spans multi-tenant commerce platforms, logistics and project-management 
 
 ---
 
-## $ ls projects
+## Projects
 
 ### Portfolio — Personal Product & Case-Study Platform
 
@@ -127,7 +127,7 @@ A role-based logistics control room for admins, dispatchers and drivers — vehi
 
 ---
 
-## $ cat experience
+## Experience & Education
 
 **Full-Stack Web Development Intern** · **DATHEON** — *Nov 2026 – Dec 2026 (4 weeks)*
 
@@ -142,7 +142,7 @@ A role-based logistics control room for admins, dispatchers and drivers — vehi
 
 ---
 
-## $ contact
+## Contact
 
 Want to talk full-stack engineering, product architecture or a build worth shipping? Reach out through any of the channels below.
 

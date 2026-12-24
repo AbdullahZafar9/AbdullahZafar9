@@ -110,9 +110,9 @@ A role-based logistics control room for admins, dispatchers and drivers — vehi
 | **TaskFlow**<br><sub>CodeAlpha Internship · Task 3</sub> | Collaborative kanban with workspaces, drag-and-drop, assignments, comments, activity feed, notifications and realtime sync | Next.js 16 · React 19 · TypeScript · Tailwind v4 · Prisma 6 · Supabase Realtime · dnd-kit · Zod | [Live](https://codealpha-taskflow-alpha.vercel.app) · [Source](https://github.com/AbdullahZafar9/CodeAlpha_TaskFlow) |
 | **ShopSphere**<br><sub>CodeAlpha Internship · Task 1</sub> | Full-stack storefront with catalogue filters, server-side cart, transactional checkout, order tracking, reviews and admin dashboard | Next.js 16 · React 19 · TypeScript · Tailwind v4 · Prisma 6 · Supabase PostgreSQL · Zod | [Live](https://codealpha-shopsphere.vercel.app) · [Source](https://github.com/AbdullahZafar9/CodeAlpha_ShopSphere) |
 | **Ripple**<br><sub>CodeAlpha Internship · Task 2</sub> | Social feed with short posts, threaded replies, likes, follow graph, editable profiles, search and auth | Next.js 16 · React 19 · TypeScript · Tailwind v4 · Prisma 6 · Supabase PostgreSQL · Zod | [Live](https://codealpha-ripple.vercel.app) · [Source](https://github.com/AbdullahZafar9/CodeAlpha_Ripple) |
-| **Deskline**<br><sub>Decode Labs · Internship task</sub> | Task board evolved from a responsive HTML/CSS/JS page to a Node API with SQLite persistence | HTML5 · CSS3 · JavaScript · Node.js · SQLite | [Page](https://abdullahzafar9.github.io/deskline/) · [Source](https://github.com/AbdullahZafar9/deskline) |
+| **InternHub**<br><sub>DecodeLabs Internship · Batch 2026</sub> | Intern management portal built across four full-stack internship projects — responsive frontend, REST API, SQLite persistence and full-stack integration | HTML5 · CSS3 · Vanilla JS · Node.js · Express 5 · SQLite | [Source](https://github.com/AbdullahZafar9/decodelabs_tasks) |
 
-<sub>Deskline's GitHub Pages link is the static page preview; the Node API and SQLite persistence run locally.</sub>
+<sub>InternHub's four project milestones, screenshots and verification results are documented in the repo README.</sub>
 
 ### Case studies on the portfolio
 

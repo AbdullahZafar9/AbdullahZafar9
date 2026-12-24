@@ -23,6 +23,83 @@ My work spans multi-tenant commerce platforms, logistics and project-management 
 
 ---
 
+## Featured Projects
+
+Four flagship builds from my portfolio — each with a full case study.
+
+### SingleCart — Multi-Tenant SaaS Marketplace
+
+<p>
+  <a href="https://singlecart.vercel.app/"><img src="https://img.shields.io/badge/Live-singlecart.vercel.app-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" alt="SingleCart live demo" /></a>
+  <a href="https://abdullahzafardev.vercel.app/projects/singlecart"><img src="https://img.shields.io/badge/Case_study-Read-0f766e?style=for-the-badge" alt="SingleCart case study" /></a>
+</p>
+
+[![SingleCart landing page — One Unified Cart. Infinite Boutiques.](./assets/projects/singlecart.webp)](https://singlecart.vercel.app/)
+
+A three-sided multi-tenant marketplace built with React, Supabase and PostgreSQL — one unified cart across boutique storefronts, with role-based panels and real-time order tracking.
+
+`React` · `Supabase` · `PostgreSQL` · `Row-Level Security` · `Supabase Auth` · `WebSockets` · `Role-Based Access`
+
+- **Unified cross-store cart** — shoppers browse multiple boutique storefronts and add items from different stores into one cart.
+- **Three-sided platform** — customer shopping, retailer fulfilment and mall administration each have dedicated flows.
+- **Database-enforced tenant isolation** — PostgreSQL Row-Level Security policies and automated triggers enforce strict tenant data isolation.
+- **Real-time order tracking** — fulfilment status updates flow through Supabase WebSockets.
+
+### Vignette — Photography & Editorial Platform
+
+<p>
+  <a href="https://vignette-archive.vercel.app/"><img src="https://img.shields.io/badge/Live-vignette--archive.vercel.app-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" alt="Vignette live demo" /></a>
+  <a href="https://abdullahzafardev.vercel.app/projects/vignette"><img src="https://img.shields.io/badge/Case_study-Read-0f766e?style=for-the-badge" alt="Vignette case study" /></a>
+</p>
+
+[![Vignette archive landing page — VIGNETTE master monograph](./assets/projects/vignette.webp)](https://vignette-archive.vercel.app/)
+
+An editorial photography archive built with Next.js, React and TypeScript — pairing scroll-driven motion choreography with AVIF/WebP media delivered through a CDN.
+
+`Next.js` · `React` · `TypeScript` · `Scroll-Driven Motion` · `AVIF` · `WebP` · `CDN`
+
+- **Scroll-driven storytelling** — sections unfold through scroll-linked interactions, including a progressive optical zoom study and a staggered plate archive.
+- **Custom motion choreography** — client-side motion is choreographed across devices, from progressive reveals to parallax galleries.
+- **Modern media delivery** — archive imagery is served in optimized AVIF and WebP through an automated cloud CDN pipeline.
+- **Color palette extraction** — archive plates include extracted palettes that can be copied as hex values.
+
+### Urban Bites — Cafe & Dining Platform
+
+<p>
+  <a href="https://urbanbites-app.vercel.app/"><img src="https://img.shields.io/badge/Live-urbanbites--app.vercel.app-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" alt="Urban Bites live demo" /></a>
+  <a href="https://abdullahzafardev.vercel.app/projects/urban-bites"><img src="https://img.shields.io/badge/Case_study-Read-0f766e?style=for-the-badge" alt="Urban Bites case study" /></a>
+</p>
+
+[![Urban Bites menu page with category filters and menu cards](./assets/projects/urban-bites.webp)](https://urbanbites-app.vercel.app/)
+
+A responsive cafe and dining platform built with React, React Router, Supabase and modular CSS custom properties — dynamic menu management, multi-field filtering, interactive configurators and multi-step table booking.
+
+`React` · `React Router` · `Supabase` · `PostgreSQL` · `CSS Custom Properties`
+
+- **Dynamic menu management** — relational Supabase schemas support live menu data and multi-field filtering.
+- **Interactive menu configurators** — menu items can be configured during the ordering flow.
+- **Multi-step table booking** — reservations keep guest progress persisted locally between steps.
+- **Responsive themed frontend** — React Router and modular CSS custom properties keep the interface consistent across screen sizes.
+
+### Skin Vision — Mobile Application · Applied ML
+
+<p>
+  <a href="https://abdullahzafardev.vercel.app/projects/skin-vision"><img src="https://img.shields.io/badge/Case_study-Read-0f766e?style=for-the-badge" alt="Skin Vision case study" /></a>
+</p>
+
+[![Illustrated Skin Vision landing screen — Skin Vision, AI-powered skin analysis built for mobile](./assets/projects/skin-vision.svg)](https://abdullahzafardev.vercel.app/projects/skin-vision)
+
+A final-year ML-powered mobile application built with Flutter, Dart and GetX — Firebase authentication, remote AI inference endpoints, AES encryption, diagnostic history and geolocation-based doctor discovery.
+
+`Flutter` · `Dart` · `GetX` · `Firebase` · `AI Inference API` · `AES Encryption` · `Geolocator`
+
+- **Remote AI inference** — image payloads are sent to remote inference endpoints through asynchronous multipart HTTP requests.
+- **Client-side encryption** — AES encryption and cryptographic hashing are integrated into the app's data handling.
+- **Auth & diagnostic history** — Firebase-backed accounts support multi-role data structures and persistent diagnostic history logs.
+- **Localized doctor discovery** — geolocator APIs support localized doctor discovery around the user.
+
+---
+
 ## Tech Stack
 
 <p align="center">
@@ -61,69 +138,21 @@ My work spans multi-tenant commerce platforms, logistics and project-management 
 
 ---
 
-## Projects
+## More Shipped Builds
 
-### Portfolio — Personal Product & Case-Study Platform
-
-**Live:** [abdullahzafardev.vercel.app](https://abdullahzafardev.vercel.app) · **Source:** [abdullah-zafar-portfolio](https://github.com/AbdullahZafar9/abdullah-zafar-portfolio)
-
-A production portfolio and case-study platform built around one typed content source, a theme-aware design system and verified project write-ups.
-
-`Next.js 16.5` · `React 19` · `TypeScript 6` · `Tailwind CSS v4` · `Motion 15` · `Lenis` · `React Bits CircularCarousel + HoloCard` · `WebGL2 Antigravity` · `next-themes` · `Resend`
-
-- **3D project showcase** — CSS 3D `CircularCarousel` driven by drag, horizontal wheel, arrow keys and autoplay (paused on hover), with reduced-motion fallbacks.
-- **HoloCard "At a glance"** — pointer-tilting, flippable profile card with theme-aware canvas artwork, a WebGL fallback and an accessible `aria-pressed` control.
-- **Site-wide motion system** — persistent WebGL2 particle field, animated type reveals and route transitions that respect `prefers-reduced-motion`.
-- **Real contact pipeline** — validated Route Handler with a signed timing token, honeypot, per-IP rate limiting and Resend delivery; success appears only after Resend confirms an email ID.
-- **Verified across devices** — light and dark themes, WCAG AA contrast, 40–44px touch targets, 16px mobile inputs and no horizontal overflow from 320px to 1920px.
-
-### ShopWave — E-commerce with Online Payment
-
-*Devloria Full Stack Internship · Project 7* · **Source:** [shopwave-ecommerce](https://github.com/AbdullahZafar9/shopwave-ecommerce)
-
-A role-based storefront and admin console: catalogue search and filters, persistent cart, wishlist, checkout through a sandbox payment gateway seam, order tracking, verified reviews and live sales analytics.
-
-`Next.js 16.5` · `TypeScript 5` · `Tailwind CSS v4` · `Prisma 6` · `Supabase PostgreSQL` · `Zod 4` · `Recharts 3` · `JWT (jose) + bcryptjs`
-
-- **Checkout integrity** — server-recomputed prices, stock, shipping and totals; legal order state transitions, automatic refunds and stock restoration.
-- **Verified reviews** — only a customer with a delivered order line can review a product, once per product; admin approval recalculates ratings from approved reviews only.
-- **Admin analytics** — revenue trend, order-status, best-seller and category charts computed from live data.
-- **Payment seam** — separate Stripe-style card, JazzCash wallet and cash-on-delivery flows behind one deterministic sandbox gateway.
-
-### FleetFlow — Fleet & Logistics Management System
-
-*Devloria Full Stack Internship · Project 6* · **Source:** [fleet-logistics-system](https://github.com/AbdullahZafar9/fleet-logistics-system)
-
-A role-based logistics control room for admins, dispatchers and drivers — vehicle and driver registries, trip dispatch, live trip map with GPS pings, fuel and maintenance logs, notifications and reporting.
-
-`Next.js 16.5` · `TypeScript 5` · `Tailwind CSS v4` · `Prisma 6` · `Supabase PostgreSQL` · `Leaflet + OpenStreetMap` · `Recharts` · `ExcelJS` · `Zod` · `JWT (jose) + bcryptjs`
-
-- **Dispatch safeguards** — availability checks, a 12-hour double-booking guard, city-coordinate distance calculation and automatic trip numbers.
-- **Live operations map** — Leaflet map for in-progress trips with markers, route lines and a GPS ping.
-- **Fleet maintenance** — fuel logs, preventive and repair jobs with overdue highlighting; vehicles leave dispatch while a job is in progress.
-- **Operational reporting** — completion, fuel efficiency and driver performance reports exported to Excel.
-
-### More shipped builds
+Additional production apps and internship projects:
 
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **Portfolio**<br><sub>Personal portfolio & case studies</sub> | Production portfolio and case-study platform with a 3D project showcase, HoloCard, WebGL2 motion and a validated Resend contact pipeline | Next.js 16.5 · React 19 · TypeScript 6 · Tailwind CSS v4 · Motion 15 · Lenis · WebGL2 · Resend | [Live](https://abdullahzafardev.vercel.app) · [Source](https://github.com/AbdullahZafar9/abdullah-zafar-portfolio) |
+| **ShopWave**<br><sub>Devloria Full Stack Internship · Project 7</sub> | E-commerce with online payment — catalogue search, cart, wishlist, sandbox card/JazzCash/COD checkout, order tracking, verified reviews and admin analytics | Next.js 16.5 · TypeScript 5 · Tailwind CSS v4 · Prisma 6 · Supabase PostgreSQL · Zod 4 · Recharts 3 · JWT | [Source](https://github.com/AbdullahZafar9/shopwave-ecommerce) |
+| **FleetFlow**<br><sub>Devloria Full Stack Internship · Project 6</sub> | Fleet and logistics control room — dispatch safeguards, live Leaflet map with GPS pings, fuel and maintenance logs, notifications and Excel reporting | Next.js 16.5 · TypeScript 5 · Tailwind CSS v4 · Prisma 6 · Supabase PostgreSQL · Leaflet · Recharts · ExcelJS · Zod | [Source](https://github.com/AbdullahZafar9/fleet-logistics-system) |
 | **TaskFlow**<br><sub>CodeAlpha Internship · Task 3</sub> | Collaborative kanban with workspaces, drag-and-drop, assignments, comments, activity feed, notifications and realtime sync | Next.js 16 · React 19 · TypeScript · Tailwind v4 · Prisma 6 · Supabase Realtime · dnd-kit · Zod | [Live](https://codealpha-taskflow-alpha.vercel.app) · [Source](https://github.com/AbdullahZafar9/CodeAlpha_TaskFlow) |
 | **ShopSphere**<br><sub>CodeAlpha Internship · Task 1</sub> | Full-stack storefront with catalogue filters, server-side cart, transactional checkout, order tracking, reviews and admin dashboard | Next.js 16 · React 19 · TypeScript · Tailwind v4 · Prisma 6 · Supabase PostgreSQL · Zod | [Live](https://codealpha-shopsphere.vercel.app) · [Source](https://github.com/AbdullahZafar9/CodeAlpha_ShopSphere) |
 | **Ripple**<br><sub>CodeAlpha Internship · Task 2</sub> | Social feed with short posts, threaded replies, likes, follow graph, editable profiles, search and auth | Next.js 16 · React 19 · TypeScript · Tailwind v4 · Prisma 6 · Supabase PostgreSQL · Zod | [Live](https://codealpha-ripple.vercel.app) · [Source](https://github.com/AbdullahZafar9/CodeAlpha_Ripple) |
 | **InternHub**<br><sub>DecodeLabs Internship · Batch 2026</sub> | Intern management portal built across four full-stack internship projects — responsive frontend, REST API, SQLite persistence and full-stack integration | HTML5 · CSS3 · Vanilla JS · Node.js · Express 5 · SQLite | [Source](https://github.com/AbdullahZafar9/decodelabs_tasks) |
 
 <sub>InternHub's four project milestones, screenshots and verification results are documented in the repo README.</sub>
-
-### Case studies on the portfolio
-
-<sub>Source is private or unpublished — the full write-ups are on the portfolio.</sub>
-
-| Project | What it does | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **SingleCart** | Three-sided multi-tenant marketplace with one cross-store cart, role-based panels and RLS-isolated tenant data | React · Supabase Auth · PostgreSQL · Row-Level Security · WebSockets | [Live](https://singlecart.vercel.app/) · [Case study](https://abdullahzafardev.vercel.app/projects/singlecart) |
-| **Vignette** | Editorial photography archive with scroll-driven motion, a progressive optical zoom study, staggered plate gallery and color palette extraction | Next.js · React · TypeScript · Motion · AVIF / WebP · CDN | [Live](https://vignette-archive.vercel.app/) · [Case study](https://abdullahzafardev.vercel.app/projects/vignette) |
-| **Urban Bites** | Cafe and dining platform with dynamic menus, multi-field filtering, interactive configurators and multi-step table booking | React · React Router · Supabase · PostgreSQL · CSS custom properties | [Live](https://urbanbites-app.vercel.app/) · [Case study](https://abdullahzafardev.vercel.app/projects/urban-bites) |
-| **Skin Vision** | Final-year Flutter app with Firebase auth, remote AI inference, AES encryption and geolocation doctor discovery | Flutter · Dart · GetX · Firebase · AI Inference API · AES · Geolocator | [Case study](https://abdullahzafardev.vercel.app/projects/skin-vision) |
 
 ---
 
